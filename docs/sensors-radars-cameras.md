@@ -11,8 +11,8 @@
 
 <script>
   const slides = [
-    { src: "assets/image1.png", caption: "Step 1: Front of Vehicle" },
-    { src: "assets/image2.png", caption: "Step 2: Rear of Vehicle" },
+    { src: "ADASFrontView.png", caption: "Step 1: Front of Vehicle" },
+    { src: "ADASRearView.png", caption: "Step 2: Rear of Vehicle" },
     { src: "assets/image3.png", caption: "Step 3: Final Assembly" }
   ];
   let current = 0;
