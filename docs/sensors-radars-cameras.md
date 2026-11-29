@@ -1,1 +1,25 @@
+# Sensors, Radars, and Cameras Overview
 
+<div class="img-viewer" style="text-align: center; max-width: 600px; margin: auto;">
+  <img id="viewer-img" src="assets/image1.png" alt="Diagram" style="width: 100%; border: 1px solid #ddd; border-radius: 4px;">
+  <p id="viewer-caption" style="font-weight: bold; margin: 8px 0;">Step 1: Overview</p>
+  <div>
+    <button onclick="changeImg(-1)">&#8592; Prev</button>
+    <button onclick="changeImg(1)">Next &#8594;</button>
+  </div>
+</div>
+
+<script>
+  const slides = [
+    { src: "assets/image1.png", caption: "Step 1: Overview" },
+    { src: "assets/image2.png", caption: "Step 2: Close-up" },
+    { src: "assets/image3.png", caption: "Step 3: Final Assembly" }
+  ];
+  let current = 0;
+
+  function changeImg(dir) {
+    current = (current + dir + slides.length) % slides.length;
+    document.getElementById("viewer-img").src = slides[current].src;
+    document.getElementById("viewer-caption").textContent = slides[current].caption;
+  }
+</script>
