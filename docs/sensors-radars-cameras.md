@@ -1,7 +1,7 @@
 # Sensors, Radars, and Cameras Overview
 
 <div class="img-viewer" style="text-align: center; max-width: 600px; margin: auto;">
-  <img id="viewer-img" src="assets/image1.png" alt="Diagram" style="width: 100%; border: 1px solid #ddd; border-radius: 4px;">
+  <img id="viewer-img" src="ADASFrontView.pngg" alt="Diagram" style="width: 100%; border: 1px solid #ddd; border-radius: 4px;">
   <p id="viewer-caption" style="font-weight: bold; margin: 8px 0;">Step 1: Overview</p>
   <div>
     <button onclick="changeImg(-1)">&#8592; Prev</button>
