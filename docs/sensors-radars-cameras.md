@@ -1,5 +1,7 @@
 # Sensors, Radars, and Cameras Overview
 
+## Locations 
+
 Use the viewer below to see all sensor, radar, and camera locations on the vehicle. 
 
 <div class="img-viewer" style="text-align: center; max-width: 600px; margin: auto;">
