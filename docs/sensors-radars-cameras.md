@@ -1,5 +1,7 @@
 # Sensors, Radars, and Cameras Overview
 
+Use the viewer below to see all sensor, radar, and camera locations on the vehicle. 
+
 <div class="img-viewer" style="text-align: center; max-width: 600px; margin: auto;">
   <img id="viewer-img" src="../images/ADASFrontView.png" alt="Diagram" style="width: 100%; border: 1px solid #ddd; border-radius: 4px;">
   <p id="viewer-caption" style="font-weight: bold; margin: 8px 0;">Front of Vehicle</p>
