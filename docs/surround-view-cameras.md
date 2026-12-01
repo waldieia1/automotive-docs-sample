@@ -16,6 +16,8 @@ The surround view camera system uses front, side, and rear cameras to create a t
 | Side cameras | Side view mirrors |
 | Rear camera  | Rear bumper  |
 
+See [Sensors, Radars, and Cameras](sensors-radars-cameras.md) for a vehicle diagram of the camera locations. 
+
 
 
 # Using the Surround View Camera
