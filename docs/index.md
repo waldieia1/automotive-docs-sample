@@ -2,7 +2,7 @@ Hello, welcome to my Driver Assistance Systems documentations sample.
 
 # About me
 
-I am a technical writer with over five years of experience documenting ADAS features for in-vehicle touchscreens.
+My name is Ian. I have been working as a technical writer for over five years documenting ADAS features for in-vehicle touchscreens.
 
 # The project
 
