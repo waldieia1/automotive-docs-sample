@@ -1,6 +1,6 @@
 # Sensors, Radars, and Cameras Overview
 
-Driver Assistance Systems use sensors, radars, and cameras positioned around the vehicle to help you in different driving scenarios. 
+Driver Assistance Systems use sensors, radars, and cameras positioned around the vehicle to help you in different driving scenarios.
 
 ## Locations 
 
