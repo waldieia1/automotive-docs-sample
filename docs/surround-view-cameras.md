@@ -45,7 +45,7 @@ The display shows the top-down view on the left side of the screen and the chose
 The camera guidelines appear on the camera display screen when you shift into reverse (R). 
 - **Green guidlelines:** The object is at a safe distance.
 - **Yellow guidelines:** The object is approaching an unsafe distance.
-- **Red guidelines:** The object is at an unsafe distance and you are at risk of a collision.
+- **Red guidelines:** The object is at an unsafe distance, and you are at risk of a collision.
   
 ## Switching Between Camera Views
 
