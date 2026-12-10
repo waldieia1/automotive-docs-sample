@@ -36,9 +36,17 @@ You can also access the camera system using the menu on the touchscreen:
 3. Press Surround View Camera System.
 4. Switch Surround View Camera System on or off.
 
+## Surround View Camera Display and Guidelines
+
 <img width="550" height="396" alt="Githubproject" src="https://github.com/user-attachments/assets/163c0c16-b8c9-4ee0-a985-9378e0446af8" />
 
 The display shows the top-down view on the left side of the screen and the chosen camera view on the right side of the screen.
+
+The camera guidelines appear on the camera display screen when you shift into reverse (R). 
+- **Green guidlelines:** The object is at a safe distance.
+- **Yellow guidelines:** The object is approaching an unsafe distance.
+- **Red guidelines:** The object is at an unsafe distance and you are at risk of a collision.
+  
 ## Switching Between Camera Views
 
 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 1rem;">
