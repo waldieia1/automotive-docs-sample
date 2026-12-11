@@ -36,4 +36,12 @@ Debris, mud, rain, sleet, or snow can obstruct the sensors, radars, and cameras,
 
 Clean all sensors, radars, and cameras using a lint-free cloth. Rinse away any dry grit or road salt before cleaning. 
 
+## Sensors, Radars, and Cameras Limitations
 
+All sensors, radars, and cameras on the vehicle have the following limitations: 
+
+- Debris, mud, rain, sleet, or snow can obstruct the sensors, radars, and cameras, causing system malfunctions and distorted camera views.
+- Severe weather such as heavy rain, snow, sleet, mist, or dense fog can scatter light, weaken signals, and obscure lines of sight, making it harder for driver assistance systems to detect or classify objects reliably.
+- Stationary hazards, pedestrians, cyclists, construction zones, and vehicles cutting into your path of travel can be detected late or missed altogether.
+- Each sensor has a restricted angle and range, making it harder to spot tight curves, steep hills, or objects near the edges.
+- Very hot or cold conditions, power or software glitches, or disabled stability modes can temporarily limit or turn off features.
