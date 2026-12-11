@@ -32,8 +32,6 @@ Use the viewer below to see all sensor, radar, and camera locations on the vehic
 
 ## Maintenance
 
-Debris, mud, rain, sleet, or snow can obstruct the sensors, radars, and cameras, causing system malfunctions and distorted camera views.
-
 Clean all sensors, radars, and cameras using a lint-free cloth. Rinse away any dry grit or road salt before cleaning. 
 
 ## Sensors, Radars, and Cameras Limitations
