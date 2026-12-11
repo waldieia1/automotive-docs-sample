@@ -17,7 +17,8 @@ Use the viewer below to see all sensor, radar, and camera locations on the vehic
 
 <script>
   const slides = [
-    { src: "../images/ADASFrontView.png", caption: "Front of Vehicle" },
+    { src: "../images/ADASFrontView.png", caption: "Front of Vehicle" }, 
+    { src: "../images/ADASSideView.png", caption: "Side of Vehicle" },
     { src: "../images/ADASRearView.png", caption: "Rear of Vehicle" },
     
   ];
