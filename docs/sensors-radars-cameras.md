@@ -36,7 +36,7 @@ Use the viewer below to see all sensor, radar, and camera locations on the vehic
 
 ## Sensors, Radars, and Cameras Limitations
 
-All sensors, radars, and cameras on the vehicle have the following limitations: 
+All sensors, radars, and cameras may not operate properly or at all in the following conditions:
 
 - Debris, mud, rain, sleet, or snow can obstruct the sensors, radars, and cameras, causing system malfunctions and distorted camera views.
 - Severe weather such as heavy rain, snow, sleet, mist, or dense fog can scatter light, weaken signals, and obscure lines of sight, making it harder for driver assistance systems to detect or classify objects reliably.
