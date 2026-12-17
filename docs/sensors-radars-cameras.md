@@ -2,6 +2,9 @@
 
 Driver Assistance Systems use sensors, radars, and cameras positioned around the vehicle to help you in different driving scenarios.
 
+!!! warning
+    Driver assistance systems do not drive the vehicle or replace an attentive driver. Always verify your surroundings and intervene immediately if a feature hesitates, misreads, or becomes unavailable.
+
 ## Locations 
 
 Use the viewer below to see all sensor, radar, and camera locations on the vehicle. 
